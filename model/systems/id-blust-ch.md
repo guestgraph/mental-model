@@ -2,7 +2,6 @@
 id: 01a17143-31aa-7ef8-813f-4a1f19056896
 source: Local
 kind: SaaS
-owner: Owner
 processor: Google Cloud
 serves:
   - Answering
@@ -19,6 +18,12 @@ serves:
 | Sign in with Google | OpenID Connect | | | HTTPS |
 | Sign in with Microsoft | OpenID Connect | | | HTTPS |
 | Sign in with GitHub | OAuth 2.0 | | | HTTPS |
+
+## Seats
+
+| Seat | Held by |
+| --- | --- |
+| Owner | Robert Blust |
 
 ## References
 
